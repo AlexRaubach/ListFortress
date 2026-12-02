@@ -20,11 +20,10 @@ gem 'turbolinks', '~> 5'
 # Build JSON APIs with ease
 gem 'jbuilder', '~> 2.5'
 
-# Sign in with google / slack
-gem 'ginjo-omniauth-slack', '~> 2.4.1'
-# gem 'omniauth-google-oauth2'
-gem 'omniauth-rails_csrf_protection', '~> 0.1'
-gem 'omniauth', '~> 1.9'
+# Sign in with Slack (strategy lives in lib/omniauth/strategies/slack.rb)
+gem 'omniauth', '~> 2.1'
+gem 'omniauth-oauth2', '~> 1.8'
+gem 'omniauth-rails_csrf_protection', '~> 1.0'
 
 # manage secrets
 gem 'figaro'

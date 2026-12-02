@@ -1,4 +1,6 @@
 ENV['RAILS_ENV'] ||= 'test'
+# OmniAuth refuses to start a sign-in without a client id.
+ENV['slack_client_id'] = 'test-client-id' if ENV['slack_client_id'].to_s.empty?
 require_relative '../config/environment'
 require 'rails/test_help'
 require 'webmock/minitest'
