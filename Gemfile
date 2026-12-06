@@ -3,7 +3,7 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
 ruby '4.0.10'
 
-gem 'rails', '~> 7.2'
+gem 'rails', '~> 8.1'
 # Use postgres as the database for Active Record
 gem 'pg'
 # Use Puma as the app server
@@ -23,14 +23,13 @@ gem 'jbuilder', '~> 2.5'
 # Sign in with Slack (strategy lives in lib/omniauth/strategies/slack.rb)
 gem 'omniauth', '~> 2.1'
 gem 'omniauth-oauth2', '~> 1.8'
-gem 'omniauth-rails_csrf_protection', '~> 1.0'
+gem 'omniauth-rails_csrf_protection', '~> 2.0'
 
 # manage secrets
 gem 'figaro'
 
 # Pagination
-gem 'will_paginate', '~> 3.1.0'
-gem 'will_paginate-bootstrap4'
+gem 'will_paginate', '~> 4.0'
 
 # Use a gem for country selection dropdown
 gem 'country_select'
@@ -58,7 +57,7 @@ gem 'image_processing'
 gem 'barnes'
 
 # Use Dalli and connection_pool for memcached
-gem 'connection_pool', '~> 2.5' # 3.x is incompatible with Rails 7.2's MemCacheStore
+gem 'connection_pool'
 gem 'dalli', '~> 3.2' # 5.x dropped SASL auth, which MemCachier requires
 
 # Use has_scope to easily filter models
@@ -86,8 +85,7 @@ group :test do
   # Adds support for Capybara system testing and selenium driver
   gem 'capybara', '>= 2.15'
   gem 'selenium-webdriver'
-  # Rails 7.2's test runner is incompatible with minitest 6
-  gem 'minitest', '~> 5.25'
+  gem 'minitest'
   # Block real HTTP in tests and stub tabletop.to / BCP / squad builder calls
   gem 'webmock'
 end
